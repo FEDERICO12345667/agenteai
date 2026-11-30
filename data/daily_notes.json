@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-01",
-    "summary": "Il lead piu' promettente di oggi e' l'Ambulatorio Veterinario Albertini-Filippi (Malo): reputazione eccellente (quasi 5 stelle su oltre 150 recensioni, clienti fedeli da 15-20 anni) ma zero presenza web, un contrasto che rende il beneficio facilissimo da spiegare a voce. Pattern confermato anche oggi: gli artigiani/professionisti con pochissima presenza online (Pellizzari a Chiuppano, il veterinario di Malo) hanno come unico contatto pubblico un telefono fisso, mentre le attivita' con una minima presenza social o un'email (Thiene Affari) restano comunque scoperte di un sito proprio, affidandosi solo a directory o vetrine di portali terzi che non controllano. Suggerimento pratico: per Thiene Affari, abituata a comunicare per iscritto (annunci, email), l'email di primo contatto ha piu' probabilita' di essere letta con calma rispetto a una telefonata a freddo riservata agli artigiani. Pellizzari Roberto e Thiene Affari hanno confidenza MEDIA: per Pellizzari c'e' il rischio di confusione con altre attivita' omonime nella stessa zona (verificare l'identita' a voce prima di procedere), mentre per Thiene Affari un risultato di ricerca ha riportato un indirizzo e un cellulare discordanti, scartati come inattendibili ma da ricontrollare rapidamente prima del primo contatto. Nessun lead di oggi ha confidenza BASSA.",
-    "leadIds": [
-      "pellizzari-roberto-tappezzeria-chiuppano",
-      "ambulatorio-veterinario-albertini-filippi-malo",
-      "thiene-affari-apolloni-silvia-thiene"
-    ]
-  },
-  {
     "date": "2026-10-02",
     "summary": "Il lead piu' promettente di oggi e' Sorio Ferramenta (Vicenza): e' l'unico con email E pagina Facebook attive, ha una storia fortissima da raccontare (bottega storica dal 1920, sempre nello stesso angolo di Piazza Matteotti) e il pitch e' quasi automatico, visto che hanno gia' comprato un dominio mai completato. Pattern confermato oggi: le micro-attivita' artigiane di Schio (falegnameria, lavanderia) hanno come unico contatto pubblico il telefono fisso, mentre un'attivita' storica piu' centrale a Vicenza ha anche social ed email. Suggerimento pratico: per Sorio Ferramenta verificare di persona, prima del contatto, che il sito 'in costruzione' sia davvero abbandonato e non affidato nel frattempo a un altro fornitore. Nessun lead di oggi ha confidenza BASSA in senso stretto, ma Sorio Ferramenta ha una sfumatura 'basso-medio' segnalata dallo Scout (a differenza degli altri non e' completamente assente online, avendo gia' dominio e Facebook) e Puli-Saba ha una presenza online complessivamente scarsa: entrambi vanno trattati con la cautela riservata ai casi meno netti.",
     "leadIds": [
@@ -563,6 +554,17 @@
       "non-solo-bar-marano-vicentino",
       "bar-pasticceria-sbabo-schio",
       "panificio-cappellotto-sarcedo"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "summary": "Lead di oggi: 5/5. Il più promettente sembra l'Osteria Al Castello di Chiuppano: oltre 700 recensioni complessive su tre piattaforme indipendenti (RestaurantGuru 4,8/5 su 195, Sluurpy 81/100 su 533, TripAdvisor 4,1/5 su 11) sono un segnale di popolarità raro per un'osteria di paese, anche se telefono e pagina Facebook meritano una verifica diretta prima del contatto per la possibile gestione cambiata di recente. Pattern confermato su scala ampia oggi: il DNS del sandbox ha dato 'nessun dominio risolve' anche per diversi siti reali e attivi scoperti solo con WebSearch (Colorarmony e Estetica Star Center a Marano Vicentino/Santorso, Piazzarossi e Carla Sport a Schio) - la doppia verifica Scout+Analista resta indispensabile. Per Guglielmi Le Donete (probabile Snc con più socie) e Osteria Al Castello (gestione non confermata) è stato usato il 'voi' per prudenza, da adattare a voce se emerge un nome specifico al contatto. Nessun lead ha confidence 'basso': tutti e 5 restano a confidenza 'alto' dopo doppia verifica indipendente.",
+    "leadIds": [
+      "la-boutique-del-fiore-breganze",
+      "il-sogno-piovene-rocchette",
+      "guglielmi-le-donete-schio",
+      "macelleria-dalla-stella-villaverla",
+      "osteria-al-castello-chiuppano"
     ]
   }
 ]
