@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-02",
-    "summary": "Il lead piu' promettente di oggi e' Sorio Ferramenta (Vicenza): e' l'unico con email E pagina Facebook attive, ha una storia fortissima da raccontare (bottega storica dal 1920, sempre nello stesso angolo di Piazza Matteotti) e il pitch e' quasi automatico, visto che hanno gia' comprato un dominio mai completato. Pattern confermato oggi: le micro-attivita' artigiane di Schio (falegnameria, lavanderia) hanno come unico contatto pubblico il telefono fisso, mentre un'attivita' storica piu' centrale a Vicenza ha anche social ed email. Suggerimento pratico: per Sorio Ferramenta verificare di persona, prima del contatto, che il sito 'in costruzione' sia davvero abbandonato e non affidato nel frattempo a un altro fornitore. Nessun lead di oggi ha confidenza BASSA in senso stretto, ma Sorio Ferramenta ha una sfumatura 'basso-medio' segnalata dallo Scout (a differenza degli altri non e' completamente assente online, avendo gia' dominio e Facebook) e Puli-Saba ha una presenza online complessivamente scarsa: entrambi vanno trattati con la cautela riservata ai casi meno netti.",
-    "leadIds": [
-      "falegnameria-zanella-schio",
-      "puli-saba-lavanderia-schio",
-      "sorio-ferramenta-vicenza"
-    ]
-  },
-  {
     "date": "2026-10-03",
     "summary": "Il lead più promettente di oggi è Salone Federico / Barberia Pasini (Valdagno): ha un'email pubblica dedicata, recensioni quasi perfette (4,8 su Google, 5,0 su Facebook) e un \"doppio nome\" che racconta da solo il problema di visibilità online, rendendo il pitch molto naturale. Esplorando per la prima volta Valdagno è emerso anche un falso positivo utile da ricordare: il Panificio Il Forno di Soldà Cesare, proposto dallo Scout con buona confidenza, è stato scartato in fase di analisi perché il suo indirizzo e telefono risultano oggi associati a un'altra attività (\"Sapori di Paese\", insediata nell'ex Panificio Soldà) — segnale di cessazione/cambio gestione non visibile dalle sole query di scouting iniziali. Suggerimento pratico: quando un candidato ha presenza online scarsa o concentrata su una sola fonte, vale la pena una query aggiuntiva mirata del tipo \"ex <nome attività>\" o \"<indirizzo> chi c'è ora\" già in fase di analisi, prima di investire tempo nella demo. Nessun lead confermato oggi ha confidence \"basso\": Pasticceria Dall'Alba ha confidence medio-alto (ottima presenza social e recensioni, ma nessuna email pubblica), Salone Federico/Barberia Pasini ha confidence medio solo per la presenza frammentata su più nomi/profili, non per dubbi sulla sua reale operatività.",
     "leadIds": [
@@ -565,6 +556,17 @@
       "guglielmi-le-donete-schio",
       "macelleria-dalla-stella-villaverla",
       "osteria-al-castello-chiuppano"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "summary": "Lead di oggi: 5/5. Il più promettente sembra il Rifugio Al Granatiere (Cogollo del Cengio): posizione storica unica sulle trincee di Monte Cengio e un pubblico molto fedele di escursionisti/mountain-biker (raccomandato da 64 su 65 su Komoot), senza nessuna presenza online propria (solo una pagina Facebook non ufficiale). Pattern notato oggi (confermato su due casi nello stesso giorno): un rating 'forte' di un aggregatore come RestaurantGuru va sempre controllato per capire se dichiara di riprendere lo stesso dato di Google (non e una seconda fonte indipendente) — ha fatto scartare Il Fornaio di Marco e Cristina (Chiuppano) e ha contribuito a scoprire che PepperONE (Breganze) risultava 'impresa cessata' su due registri camerali, nonostante la pagina Facebook fosse ancora visibile con recensioni. Un lead di oggi, Carollo Anna Maria (Lugo di Vicenza), ha controlli e identita solidi ma promettenza debole (nessuna pagina social o recensione trovata): va verificato di persona prima di investire troppo tempo. Suggerimento: dato che su 62 giudizi dell'utente nessun lead ha ancora ricevuto una risposta positiva, vale la pena rivedere se il canale Facebook come primo contatto sia davvero il piu efficace o se la telefonata debba diventare il canale predefinito quando il numero e confermato da piu fonti.",
+    "leadIds": [
+      "salone-michela-fara-vicentino",
+      "carollo-anna-maria-lugo-di-vicenza",
+      "beauty-salone-costa-elena-fara-vicentino",
+      "lodovico-abbigliamento-chiuppano",
+      "rifugio-al-granatiere-cogollo-del-cengio"
     ]
   }
 ]
