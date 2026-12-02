@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-10-03",
-    "summary": "Il lead più promettente di oggi è Salone Federico / Barberia Pasini (Valdagno): ha un'email pubblica dedicata, recensioni quasi perfette (4,8 su Google, 5,0 su Facebook) e un \"doppio nome\" che racconta da solo il problema di visibilità online, rendendo il pitch molto naturale. Esplorando per la prima volta Valdagno è emerso anche un falso positivo utile da ricordare: il Panificio Il Forno di Soldà Cesare, proposto dallo Scout con buona confidenza, è stato scartato in fase di analisi perché il suo indirizzo e telefono risultano oggi associati a un'altra attività (\"Sapori di Paese\", insediata nell'ex Panificio Soldà) — segnale di cessazione/cambio gestione non visibile dalle sole query di scouting iniziali. Suggerimento pratico: quando un candidato ha presenza online scarsa o concentrata su una sola fonte, vale la pena una query aggiuntiva mirata del tipo \"ex <nome attività>\" o \"<indirizzo> chi c'è ora\" già in fase di analisi, prima di investire tempo nella demo. Nessun lead confermato oggi ha confidence \"basso\": Pasticceria Dall'Alba ha confidence medio-alto (ottima presenza social e recensioni, ma nessuna email pubblica), Salone Federico/Barberia Pasini ha confidence medio solo per la presenza frammentata su più nomi/profili, non per dubbi sulla sua reale operatività.",
-    "leadIds": [
-      "pasticceria-dallalba-valdagno",
-      "salone-federico-pasini-valdagno"
-    ]
-  },
-  {
     "date": "2026-10-04",
     "summary": "Il lead più promettente di oggi è Dalle Carbonare Gianluigi (idraulico/termoidraulico, Carrè): assenza totale di presenza online (niente sito, social o email) a fronte di un bisogno molto concreto e ricorrente (perdite, caldaie rotte), che rende il beneficio di un sito facilissimo da spiegare anche in una breve telefonata. Pattern confermato ancora una volta: gli artigiani tecnici isolati (idraulici, tappezzieri, falegnami già visti nei giorni scorsi) restano scoperti su tutti i canali digitali e raggiungibili solo per telefono, mentre le attività a contatto diretto col pubblico (toelettatura, ristorazione) mantengono quasi sempre almeno un profilo social attivo. Novità di oggi: Pizzeria Il MezzoMetro (Piovene Rocchette) è il primo lead della settimana con GIÀ una buona presenza social propria (Facebook e Instagram attivi, recensioni ottime): per questo ha confidence MEDIA, perché il pitch non può più fare leva sulla scoperta online ma su un beneficio diverso (indipendenza dagli algoritmi social, punto di riferimento fisso su Google) — da verificare sul campo se regge altrettanto bene. Suggerimento pratico: per i lead 'già social-attivi' come questo vale la pena preparare in anticipo un secondo argomento di vendita più sofisticato, oltre alla semplice 'assenza online', perché il titolare potrebbe sentirsi già sufficientemente visibile. Nessun lead di oggi ha confidence 'basso' in senso stretto, ma sia Giulia and Dogs (Chiuppano, confidence medio-alto) sia soprattutto Pizzeria Il MezzoMetro (confidence medio) vanno trattati con un minimo di cautela: per quest'ultima resta anche da confermare sul campo, senza darla per certa nel primo contatto, l'ipotesi che la ragione sociale dietro l'insegna sia 'Pizzeria Grisù di Rossi Selina'.",
     "leadIds": [
@@ -567,6 +559,17 @@
       "beauty-salone-costa-elena-fara-vicentino",
       "lodovico-abbigliamento-chiuppano",
       "rifugio-al-granatiere-cogollo-del-cengio"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "summary": "Lead di oggi: 5/5. Esaminati circa 19 candidati in 2 giri di Scout (3+3). Primo giro: AALT CAFFÈ (Thiene) e Estetica Katia (Malo) confermati; Casello 6 (Piovene R.) e MiaPizza (Chiuppano) scartati preventivamente dal Direttore per precedenti storici (pattern di rischio gia' noto); Bar Casa del Giovane (Marano V., bar parrocchiale) e Salone Damì (Breganze, promettenza insufficiente) bocciati dall'Analista. Secondo giro di rinforzo su comuni/settori non ancora esplorati oggi: confermati Sangiorgio Barbershop (Thiene), La Beccheria (Zanè), Gastronomia Vergani (Malo); scartati Gli Amici di Paco (Breganze, precedente storico), Ristorante Da Lino e La Frasca a Marchesante (Fara Vicentino, entrambi con sito proprio trovato solo in fase di revisione indipendente), Piccole Canaglie (Schio, sito proprio trovato). Nessun candidato accettato senza il controllo rigoroso V1-V3 completo. Il piu' promettente di oggi e' La Beccheria (Zanè): macelleria storica con oltre 1150 follower Facebook e 300 check-in, gestione familiare Giovanni e Desy, nessuna presenza online oltre ai social. Recuperato inoltre un commit del 1/12 rimasto scollegato da main (vedi nota tecnica).",
+    "leadIds": [
+      "aalt-caffe-thiene",
+      "estetica-katia-malo",
+      "sangiorgio-barbershop-thiene",
+      "la-beccheria-zane",
+      "gastronomia-vergani-malo"
     ]
   }
 ]
