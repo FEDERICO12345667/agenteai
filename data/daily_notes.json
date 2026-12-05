@@ -1,14 +1,5 @@
 [
  {
-  "date": "2026-10-06",
-  "summary": "Il lead piu' promettente di oggi e' Malombra (Vicenza): email affidabile e automatizzabile, zero presenza online propria (solo recensioni scritte da terzi) e un posizionamento premium (vini naturali, atmosfera intima) che rende il beneficio facile da comunicare. Pattern notato: diverse attivita' storiche della zona hanno gia' sentito il bisogno di un sito ma non l'hanno mai completato (Carrozzeria Rondon ha un dominio registrato dal 2015 circa rimasto 'in costruzione'), un argomento di apertura molto efficace. Suggerimento pratico: Macelleria Gasparella e Carrozzeria Rondon vanno entrambe contattate via messaggio privato Facebook (invio manuale): conviene raggrupparle in un'unica sessione quando ci si collega ai social. Nessun lead di oggi ha confidence 'basso', ma per Macelleria Gasparella va verificata di persona la recensione negativa recente su Tripadvisor e gli orari discordanti, mentre per Carrozzeria Rondon va chiarita la forma societaria (S.n.c. vs S.a.s.) e l'affidabilita' dell'email trovata su aggregatore prima di usarla.",
-  "leadIds": [
-   "macelleria-gasparella-zane",
-   "carrozzeria-rondon-zane",
-   "malombra-vicenza"
-  ]
- },
- {
   "date": "2026-10-07",
   "summary": "Il lead più promettente di oggi è la Gelateria Il Piacere (Schio): rating altissimo (4,8/5 su quasi 470 recensioni) e una storia concreta da raccontare (linea certificata AIC senza glutine), ma è anche il caso più estremo visto finora perché non ha ALCUN canale digitale pubblico (niente telefono, email, social o PEC) — per questo l'unico approccio possibile è una visita diretta in negozio, idealmente preceduta da una verifica tramite elenco telefonico pubblico per non fare un viaggio a vuoto. Gli altri due lead di oggi, Ottica Pietrobelli (Piovene Rocchette) e Tabaccheria Ciscato Carlo (Chiuppano), hanno ENTRAMBI confidenza BASSA e vanno verificati manualmente prima di contattare: l'unica fonte trovata per ciascuno è un aggregatore di dati camerali, senza alcuna conferma indipendente (niente Google Maps, recensioni o social); per Ciscato c'è inoltre un concreto rischio di confondersi con un'altra tabaccheria nello stesso comune (Via Roma 68 vs Via Roma 24), quindi lo script prevede una telefonata di sola verifica prima di qualunque proposta. Pattern notato: esplorando oggi settori più \"di nicchia\" (gelateria, ottica, tabaccheria) rispetto a ristorazione/estetica/parrucchieri dei giorni scorsi, la presenza online cala bruscamente, segno che vale la pena continuare a battere questi settori meno \"social-friendly\" per trovare lead autentici. Suggerimento pratico: per i due lead a bassa confidenza usare sempre la telefonata di verifica come primo passo, e per la Gelateria Il Piacere valutare se vale la pena una visita a sorpresa vista l'assenza totale di contatti verificabili in anticipo.",
   "leadIds": [
@@ -574,6 +565,17 @@
    "al-cantinon-thiene",
    "papillon-casetta-rossa-thiene",
    "sm-parrucchieri-marchioro-schio"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "summary": "Lead di oggi: 5/5. Il più promettente sembra D'Antoni Parrucchieri (Zugliano): recensioni quasi perfette su due directory indipendenti (4,9/5 su 49 voti Infobel, 4,83/5 su 193 voti aggregati Cylex), 2 dipendenti e sede di stage per nuovi acconciatori, segnale di attività solida e radicata nel territorio. Pattern notato: il controllo preventivo contro la lavagna storica ha di nuovo intercettato un candidato già scartato il giorno precedente (Leon D'oro da Demis, Villaverla, sito leondorodademis.it) prima di sprecare una revisione Analista — confermando quanto sia indispensabile ripeterlo ogni giorno. Comuni come Thiene, Schio, Chiuppano, Zanè e Piovene Rocchette restano molto saturi: oggi la rotazione su Carrè/Marano V./Villaverla, Zugliano/Sarcedo/Calvene e Malo/Breganze/Fara V./Lugo/Cogollo ha funzionato bene (6 candidati validi trovati al primo giro di Scout, nessun giro di rinforzo necessario). Nessun lead di oggi ha confidence \"basso\" (tutti \"alto\", come richiesto). Attenzione particolare per El Baretto (Cogollo del Cengio): due pagine dello stesso aggregatore riportano punteggi opposti (4,8/5 vs 1,8/5 su 63 voti) per lo stesso locale — nei messaggi non è stato usato nessun numero di stelle, solo i dati social verificati.",
+  "leadIds": [
+   "dantoni-parrucchieri-zugliano",
+   "pizzeria-charlot-marano-vicentino",
+   "pasticceria-bar-gasparotto-breganze",
+   "el-baretto-cogollo-del-cengio",
+   "fioreria-loredana-malo"
   ]
  }
 ]
