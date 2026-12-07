@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-08",
-    "summary": "Il lead più promettente di oggi è, sorprendentemente, quello senza alcun contatto diretto: Giulia Gabrieli Fotografia (Valdagno), perché i segnali di fondo sono solidi (recensioni a 5 stelle, profilo aggiornato a giugno 2026, prezzi chiari) e il problema è puramente di canale, non di sostanza — basta scoprire se la piattaforma matrimonio.com permette un messaggio diretto. Pattern notato esplorando per la prima volta Marano Vicentino, Malo e Valdagno con settori di nicchia (gioielleria di marca, negozio bici specializzato, fotografia matrimoni): la presenza online scende quasi a zero su TUTTI i canali, non solo sul sito proprio — due lead su tre (Stefani e Gabrieli) non hanno nemmeno un telefono o social verificabile, e il terzo (Record Bike) ha solo un numero non confermato da un aggregatore. Suggerimento pratico: per Record Bike la prima mossa deve essere la telefonata di sola verifica del numero prima di qualunque proposta, dato che la fonte è un aggregatore terzo senza controllo incrociato; per Gioielleria Stefani vale la pena un passaggio diretto in negozio (è in piazza, centralissima) combinato con un controllo veloce su Pagine Bianche per un eventuale numero fisso non emerso. Gioielleria Stefani (confidence medio) e Record Bike (confidence medio-basso) vanno trattati con cautela sui dati di contatto; Giulia Gabrieli Fotografia ha confidence BASSA sulla presenza online (non sulla sua operatività, che appare solida) e va verificata manualmente — in particolare l'indirizzo non confermato — prima di qualsiasi tentativo di contatto.",
-    "leadIds": [
-      "gioielleria-stefani-marano-vicentino",
-      "record-bike-malo",
-      "giulia-gabrieli-fotografia-valdagno"
-    ]
-  },
-  {
     "date": "2026-10-09",
     "summary": "Giornata in due giri su richiesta esplicita dell'utente di continuare a cercare finché non si trovano lead validi. Primo giro (Carrè, Vicenza città, Santorso): zero candidati validi, tutti scartati per verifica DNS positiva (agriturismi/osteria a Santorso, pasticceria/bar/trattorie a Vicenza con dominio proprio già esistente) o per impossibilità di identificare il nome commerciale esatto nelle directory di Carrè. Secondo giro (Chiuppano, Thiene, Malo, Schio, Zanè, Marano Vicentino, Valdagno, Piovene Rocchette, 19 candidati esaminati): 3 lead validi trovati e confermati dopo doppio controllo (Scout + revisione critica dell'Analista). Il più promettente è Trattoria Pizzeria Gato Nero (Chiuppano): 4,8/5 su 216 recensioni RestaurantGuru ma nessun sito, gap reputazione/visibilità online molto netto e facile da comunicare. Gli altri due sono Fioreria Santa Croce (Schio, 50+ anni di attività, specializzata in allestimenti per matrimoni) e Gelateria Del Favero (Piovene Rocchette, dal 1945, 80 anni di conduzione familiare). Pattern notato: tutti e 3 i lead di oggi hanno come UNICO canale pubblico la pagina Facebook, nessuna email/telefono/PEC trovati, quindi l'invio dei messaggi andrà fatto manualmente dall'utente. Nello stesso giro sono stati scartati con successo diversi falsi positivi con sito già esistente (Pizzeria Pan e Vin, MiaPizza Chiuppano, Il Massimo del Gelato, Estetica Sonia, L'arte del pane), confermando il valore del controllo DNS sistematico. Suggerimento pratico: raggruppare l'invio dei tre messaggi Facebook in un'unica sessione quando l'utente si collega ai social. Nessun lead di oggi ha confidenza sotto \"alto\".",
     "leadIds": [
@@ -578,6 +569,17 @@
       "estetica-bellessere-sarcedo",
       "bar-pasticceria-carollo-villaverla",
       "boutique-caroline-zane"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "summary": "Lead di oggi: 5/5. Il più promettente sembra Pizzeria Ristorante Da Loris (Schio): oltre 60 anni di storia (dal 1963), quasi 1.000 recensioni complessive tra Facebook e aggregatori, e un dettaglio commerciale raro — un vecchio sito (pizzeriadaloris.com) ancora citato online ma con orari sbagliati, un gancio concreto per la proposta (lead comunque valido per la regola sui siti vecchi/trascurati). Pattern confermato da data/feedback.json: nessuna risposta positiva finora (29 inviati, 7 risposto_no, 0 risposto_si), quindi nessun canale ha ancora dimostrato di funzionare meglio degli altri — ho scelto il canale consigliato lead per lead in base a dove la presenza social è più solida (Facebook per 4 lead su 5, telefono per Bar da Tonin). Suggerimento pratico: restano disponibili per i prossimi giorni due riserve verificate 'alto' non usate oggi (Thiene Fiorita, fioreria a Thiene, promettenza debole: poche recensioni; e i candidati solo-Scout Medoro e La Maison Toelettatura, entrambe toelettature a Thiene, non ancora passate in revisione Analista), utili perché Chiuppano/Carrè/Zanè/Thiene restano molto saturi su parrucchieri/estetica dopo oltre 60 giorni di ricerca. Nessun lead di oggi ha confidence 'basso': tutti e cinque hanno confidence 'alto' con controllo sito completo (dnsprobe + WebSearch) e doppia verifica indipendente Scout+Analista.",
+    "leadIds": [
+      "bar-da-tonin-cogollo-del-cengio",
+      "pizzeria-da-loris-schio",
+      "devali-marano-vicentino",
+      "gelateria-millennium-breganze",
+      "i-sapori-della-terra-malo"
     ]
   }
 ]
