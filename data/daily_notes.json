@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-09",
-    "summary": "Giornata in due giri su richiesta esplicita dell'utente di continuare a cercare finché non si trovano lead validi. Primo giro (Carrè, Vicenza città, Santorso): zero candidati validi, tutti scartati per verifica DNS positiva (agriturismi/osteria a Santorso, pasticceria/bar/trattorie a Vicenza con dominio proprio già esistente) o per impossibilità di identificare il nome commerciale esatto nelle directory di Carrè. Secondo giro (Chiuppano, Thiene, Malo, Schio, Zanè, Marano Vicentino, Valdagno, Piovene Rocchette, 19 candidati esaminati): 3 lead validi trovati e confermati dopo doppio controllo (Scout + revisione critica dell'Analista). Il più promettente è Trattoria Pizzeria Gato Nero (Chiuppano): 4,8/5 su 216 recensioni RestaurantGuru ma nessun sito, gap reputazione/visibilità online molto netto e facile da comunicare. Gli altri due sono Fioreria Santa Croce (Schio, 50+ anni di attività, specializzata in allestimenti per matrimoni) e Gelateria Del Favero (Piovene Rocchette, dal 1945, 80 anni di conduzione familiare). Pattern notato: tutti e 3 i lead di oggi hanno come UNICO canale pubblico la pagina Facebook, nessuna email/telefono/PEC trovati, quindi l'invio dei messaggi andrà fatto manualmente dall'utente. Nello stesso giro sono stati scartati con successo diversi falsi positivi con sito già esistente (Pizzeria Pan e Vin, MiaPizza Chiuppano, Il Massimo del Gelato, Estetica Sonia, L'arte del pane), confermando il valore del controllo DNS sistematico. Suggerimento pratico: raggruppare l'invio dei tre messaggi Facebook in un'unica sessione quando l'utente si collega ai social. Nessun lead di oggi ha confidenza sotto \"alto\".",
-    "leadIds": [
-      "fioreria-santa-croce-schio",
-      "trattoria-pizzeria-gato-nero-chiuppano",
-      "gelateria-del-favero-piovene-rocchette"
-    ]
-  },
-  {
     "date": "2026-10-10",
     "summary": "Esplorando per la prima volta a fondo Vicenza città e Marano Vicentino su parrucchieri/estetica/botteghe (ampliato alle pizzerie per necessità), lo Scout ha trovato solo 2 lead solidi, entrambi un caso limite finora raro: zero canali di contatto digitali (niente telefono, email, social o PEC) nonostante reputazioni eccellenti e verificabili — Cuore (96° a 50 Top Pizza Italia 2023, 2 spicchi Gambero Rosso) e Fariza Estetica e Pilates (4,9/5 su 164 recensioni verificate Treatwell). Il più promettente è probabilmente Fariza, perché il volume di recensioni verificate su una piattaforma di prenotazione è un segnale di clientela attiva più solido delle sole fonti editoriali di Cuore, e perché un centro estetico cittadino è più facilmente raggiungibile di persona di una pizzeria aperta solo a cena. Pattern notato: nei contesti più urbani/affermati la presenza online può scendere a zero proprio perché passaparola e stampa bastano già a riempire l'attività, un meccanismo diverso dal classico 'piccola attività isolata senza mezzi' visto nei giorni scorsi. Suggerimento pratico: per entrambi i lead di oggi tentare prima un'ultima verifica tramite 192.it/Pagine Bianche per un numero di telefono, così da non rischiare un viaggio a vuoto; se anche questa verifica fallisce, resta solo la visita diretta con gli script a voce preparati dal Copywriter. Nessun lead di oggi ha confidenza sotto \"alto\", ma entrambi vanno trattati con un avviso particolare: essendo privi di qualunque contatto verificabile, il primo tentativo reale è comunque una visita a sorpresa, non un messaggio scritto o una telefonata pre-concordata.",
     "leadIds": [
@@ -580,6 +571,17 @@
       "devali-marano-vicentino",
       "gelateria-millennium-breganze",
       "i-sapori-della-terra-malo"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "summary": "Lead di oggi: 5/5. Esaminati 8 candidati in totale, 1 solo giro di Scout (comuni/settori ruotati: botteghe su Chiuppano/Carre/Zane/Santorso, ristorazione poi bar/pasticcerie su Thiene/Piovene R./Marano V./Schio, parrucchieri/estetica poi botteghe su Malo/Calvene/Lugo/Zugliano/Sarcedo/Fara V./Villaverla/Breganze/Cogollo). 7 candidati su 8 confermati OK dalla revisione critica dell'Analista, 1 bocciato (Salone Donna Simonato, Calvene, per promettenza insufficiente: i due segnali di promettenza indicati dallo Scout non sono risultati verificabili in modo indipendente). Scelti i 5 piu promettenti: Caffe Giardini (Piovene Rocchette, buffetteria con articolo di stampa locale), Pasticceria La Rotonda (Marano Vicentino, 360 recensioni aggiornate su piatti.menu nonostante un falso segnale di chiusura isolato e obsoleto su Tripadvisor/RestaurantGuru), Fioridea Vania (Lugo di Vicenza, fioreria/bomboniere dal 1988 con un vecchio dominio morto usato come gancio di vendita), A&G Vaniglia e Cioccolato (Schio, gelateria con 94 recensioni Google 4,3/5 e presenza nell'elenco ufficiale di Visit Schio), Pasticceria La Thienese (Thiene, pasticceria storica con passaggio di gestione). Riserve verificate 'alto' non usate: Macelleria Timonchio (Santorso) ed Estetica e Solarium Armonia (Villaverla). Controllo di qualita del Direttore: in 3 lead su 5 (Caffe Giardini, La Rotonda, La Thienese) i messaggi del Copywriter mescolavano forme 'voi' e 'lei' per titolari singoli: corretti con un giro di revisione per ciascuno, ora tutti coerenti.",
+    "leadIds": [
+      "caffe-giardini-piovene-rocchette",
+      "pasticceria-la-rotonda-marano-vicentino",
+      "fioridea-vania-lugo-di-vicenza",
+      "ag-vaniglia-e-cioccolato-schio",
+      "pasticceria-la-thienese-thiene"
     ]
   }
 ]
