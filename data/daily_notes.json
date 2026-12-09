@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-10-10",
-    "summary": "Esplorando per la prima volta a fondo Vicenza città e Marano Vicentino su parrucchieri/estetica/botteghe (ampliato alle pizzerie per necessità), lo Scout ha trovato solo 2 lead solidi, entrambi un caso limite finora raro: zero canali di contatto digitali (niente telefono, email, social o PEC) nonostante reputazioni eccellenti e verificabili — Cuore (96° a 50 Top Pizza Italia 2023, 2 spicchi Gambero Rosso) e Fariza Estetica e Pilates (4,9/5 su 164 recensioni verificate Treatwell). Il più promettente è probabilmente Fariza, perché il volume di recensioni verificate su una piattaforma di prenotazione è un segnale di clientela attiva più solido delle sole fonti editoriali di Cuore, e perché un centro estetico cittadino è più facilmente raggiungibile di persona di una pizzeria aperta solo a cena. Pattern notato: nei contesti più urbani/affermati la presenza online può scendere a zero proprio perché passaparola e stampa bastano già a riempire l'attività, un meccanismo diverso dal classico 'piccola attività isolata senza mezzi' visto nei giorni scorsi. Suggerimento pratico: per entrambi i lead di oggi tentare prima un'ultima verifica tramite 192.it/Pagine Bianche per un numero di telefono, così da non rischiare un viaggio a vuoto; se anche questa verifica fallisce, resta solo la visita diretta con gli script a voce preparati dal Copywriter. Nessun lead di oggi ha confidenza sotto \"alto\", ma entrambi vanno trattati con un avviso particolare: essendo privi di qualunque contatto verificabile, il primo tentativo reale è comunque una visita a sorpresa, non un messaggio scritto o una telefonata pre-concordata.",
-    "leadIds": [
-      "cuore-pizzeria-marano-vicentino",
-      "fariza-estetica-pilates-vicenza"
-    ]
-  },
-  {
     "date": "2026-10-11",
     "summary": "Giornata con ricerca difficile: primo giro dello Scout su Thiene/Schio/Valdagno/Santorso/Piovene Rocchette/Zanè/Carrè ha trovato solo un candidato (Caffè Carducci, Thiene) con un'unica fonte aggregatore (Sluurpy) e nessuna pagina Facebook/Instagram propria, bocciato dal Direttore ancora prima dell'Analista per violazione della regola di scarto 2 del metodo (solo aggregatori, nessuna scheda propria). Un secondo giro dello Scout, con criteri più stringenti (richiesta esplicita di una fonte diretta non-aggregatore), ha prodotto l'unico lead valido di oggi: Ma.Giò, panificio artigianale di Zanè, Premio Foglia Gambero Rosso (guida Pane e Panettieri d'Italia 2026, confermato 2027) ma con ASSOLUTAMENTE nessun canale digitale reperibile (zero telefono, email, social, PEC) — il caso più estremo visto finora, superiore anche a Cuore e Fariza di ieri. Il lead è comunque solido perché il riconoscimento editoriale è verificato e indipendente, non un'ipotesi debole, e il gap reputazione/invisibilità online è un hook fortissimo. Pattern confermato: nei comuni più piccoli già battuti a fondo nei giorni scorsi, la ricerca restituisce quasi solo aggregatori generici inaffidabili (Sluurpy, RestaurantGuru) che la regola di scarto 2 filtra correttamente (2 scarti oggi per questo motivo: Caffè Carducci e Gelateria Santa Rosa). Suggerimento pratico: i lead 'a zero contatti' (Gelateria Il Piacere, Cuore, Fariza, e ora Ma.Giò) si stanno accumulando: conviene che l'utente dedichi presto un giro di visite fisiche a sorpresa per questo gruppo, magari in un unico pomeriggio in zone vicine. Nessun lead di oggi ha confidence sotto 'alto', ma la possibile identità del titolare di Ma.Giò (nome trovato su fonte a bassa affidabilità) va verificata di persona prima di nominare chiunque.",
     "leadIds": [
@@ -582,6 +574,17 @@
       "fioridea-vania-lugo-di-vicenza",
       "ag-vaniglia-e-cioccolato-schio",
       "pasticceria-la-thienese-thiene"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "summary": "Lead di oggi: 5/5. Il più promettente sembra Millybar (Santorso): recensioni solide da due fonti indipendenti (TripAdvisor ~4,5/5 su 396 recensioni, Sluurpy 4,1/5 su 836 voti) e le bruschette molto apprezzate dai clienti. Pattern notato: il controllo preventivo contro la lavagna storica ha intercettato 3 falsi candidati del giro di rinforzo gia' noti come scartati (Harmonie Hair Spa Schio con sito harmoniehairspa.it, PepperONE Breganze con impresa cessata, Pasticceria Fabris Lugo di Vicenza come grossista B2B), e la revisione indipendente dell'Analista ne ha bocciato un quarto (Valentina Anzolin, Malo: sito valentinaanzolin.com trovato solo con WebSearch extended nonostante DNS negativo) - confermando che il controllo in 3 passi e l'incrocio con la lavagna restano essenziali anche quando il DNS sembra pulito. Dal registro feedback.json, 'ha gia' un sito' resta il motivo di scarto piu' frequente dell'utente: suggerisco di continuare a fare sempre la WebSearch extended sul dominio sospetto, non solo quella standard. Spunto pratico: oggi lo Scout di Lugo di Vicenza ha trovato utile il portale locale lugoacquista.it (schema '<comune>acquista.it'): vale la pena provarlo anche per altri piccoli comuni della zona nei prossimi giorni. Nessun lead di oggi ha confidence 'basso' (tutti 'alto'), quindi non serve una verifica manuale aggiuntiva prima di contattare, a parte i dettagli minori segnalati nelle note di ciascun lead (es. civico incerto per la Trattoria Giuseppe Verdi, titolare non confermato per Il Paradiso del Capello).",
+    "leadIds": [
+      "trattoria-giuseppe-verdi-zane",
+      "millybar-santorso",
+      "bottega-faccin-thiene",
+      "nathalie-moda-cogollo-del-cengio",
+      "il-paradiso-del-capello-schio"
     ]
   }
 ]
