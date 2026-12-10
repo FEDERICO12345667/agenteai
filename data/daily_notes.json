@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-10-11",
-    "summary": "Giornata con ricerca difficile: primo giro dello Scout su Thiene/Schio/Valdagno/Santorso/Piovene Rocchette/Zanè/Carrè ha trovato solo un candidato (Caffè Carducci, Thiene) con un'unica fonte aggregatore (Sluurpy) e nessuna pagina Facebook/Instagram propria, bocciato dal Direttore ancora prima dell'Analista per violazione della regola di scarto 2 del metodo (solo aggregatori, nessuna scheda propria). Un secondo giro dello Scout, con criteri più stringenti (richiesta esplicita di una fonte diretta non-aggregatore), ha prodotto l'unico lead valido di oggi: Ma.Giò, panificio artigianale di Zanè, Premio Foglia Gambero Rosso (guida Pane e Panettieri d'Italia 2026, confermato 2027) ma con ASSOLUTAMENTE nessun canale digitale reperibile (zero telefono, email, social, PEC) — il caso più estremo visto finora, superiore anche a Cuore e Fariza di ieri. Il lead è comunque solido perché il riconoscimento editoriale è verificato e indipendente, non un'ipotesi debole, e il gap reputazione/invisibilità online è un hook fortissimo. Pattern confermato: nei comuni più piccoli già battuti a fondo nei giorni scorsi, la ricerca restituisce quasi solo aggregatori generici inaffidabili (Sluurpy, RestaurantGuru) che la regola di scarto 2 filtra correttamente (2 scarti oggi per questo motivo: Caffè Carducci e Gelateria Santa Rosa). Suggerimento pratico: i lead 'a zero contatti' (Gelateria Il Piacere, Cuore, Fariza, e ora Ma.Giò) si stanno accumulando: conviene che l'utente dedichi presto un giro di visite fisiche a sorpresa per questo gruppo, magari in un unico pomeriggio in zone vicine. Nessun lead di oggi ha confidence sotto 'alto', ma la possibile identità del titolare di Ma.Giò (nome trovato su fonte a bassa affidabilità) va verificata di persona prima di nominare chiunque.",
-    "leadIds": [
-      "ma-gio-panificio-zane"
-    ]
-  },
-  {
     "date": "2026-10-12",
     "summary": "Giornata difficile per varietà geografica: lo Scout ha esplorato Chiuppano e Malo per bar/pasticcerie/botteghe senza risultato (directory generaliste non indicizzano bene questi due piccoli comuni per questi settori), quindi si e' concentrato su Vicenza città nel settore parrucchieri/acconciatori usando Treatwell come fonte diretta. Il lead piu' promettente di oggi e' Hair Studio (Maurizio, Vicenza): quasi 350 recensioni verificate a 4,9/5 gestite da un solo parrucchiere che lavora da solo, segno di scarsissimo tempo/competenze per gestire una presenza online nonostante una domanda fortissima — gap reputazione/visibilita' molto netto. Jacqueline Parrucchieri (Vicenza) e' simile ma con meno recensioni (80 contro quasi 350). Pattern notato: oggi un secondo candidato ('Parrucchiera Giorgia' via Quasimodo) e' stato scartato dall'Analista perche' la ragione sociale trovata su registro imprese non era abbinabile con certezza alla scheda Treatwell (indirizzo dietro paywall) — conferma che l'incrocio con un registro imprese senza indirizzo pubblico va trattato con grande cautela, scartando nel dubbio. Suggerimento pratico: ENTRAMBI i lead di oggi sono casi limite a zero contatti digitali (nessun telefono/email/social/PEC, solo scheda Treatwell): vanno trattati esclusivamente con una visita diretta in salone (non un messaggio scritto), idealmente raggruppando le due visite nella stessa zona di Vicenza centro nello stesso giro. Nessun lead di oggi ha confidence sotto 'alto', ma per entrambi manca qualsiasi contatto telefonico: utile, una volta sul posto, raccogliere subito un numero per poter fissare un secondo passaggio se il primo non basta.",
     "leadIds": [
@@ -585,6 +578,17 @@
       "bottega-faccin-thiene",
       "nathalie-moda-cogollo-del-cengio",
       "il-paradiso-del-capello-schio"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "summary": "Lead di oggi: 5/5. Il più promettente sembra Panificio Broccardo (Santorso): attività storica dal 1993, verificata ATTIVA dal registro camerale (4 dipendenti al 2025, PEC regolare) nonostante zero presenza social, con recensioni molto positive (4,8/5 su RestaurantGuru) che parlano di pane sempre ottimo e prezzi giusti. Pattern confermato dai dati reali (data/feedback.json): su 29 lead inviati finora, 7 risposte negative (spesso perché l'attività aveva già un sito) e ancora 0 'interessati' — il rigore sui controlli resta la priorità assoluta, non la quantità. Oggi il controllo preventivo contro la lavagna storica ha funzionato bene: ha intercettato e scartato 2 candidati che superavano i controlli del giorno ma avevano in realtà un sito attivo (Calvenere, calvenere.com; Agriturismo Marinea, agriturismomarinea.net), risparmiando un giro di revisione inutile. Nessun lead con confidence 'basso' oggi: tutti e 5 sono 'alto'. Suggerimento pratico: per candidati senza alcuna presenza social (come Panificio Broccardo), il controllo sul registro camerale (stato attivo/cessato, numero dipendenti) resta il modo più rapido per escludere il rischio di dato obsoleto, prima ancora di cercare un sito.",
+    "leadIds": [
+      "alimentari-4-strade-schio",
+      "la-corte-dei-giusti-malo",
+      "bar-pesa-thiene",
+      "panificio-broccardo-santorso",
+      "confine-cafe-thiene"
     ]
   }
 ]
