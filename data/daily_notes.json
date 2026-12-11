@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-10-12",
-    "summary": "Giornata difficile per varietà geografica: lo Scout ha esplorato Chiuppano e Malo per bar/pasticcerie/botteghe senza risultato (directory generaliste non indicizzano bene questi due piccoli comuni per questi settori), quindi si e' concentrato su Vicenza città nel settore parrucchieri/acconciatori usando Treatwell come fonte diretta. Il lead piu' promettente di oggi e' Hair Studio (Maurizio, Vicenza): quasi 350 recensioni verificate a 4,9/5 gestite da un solo parrucchiere che lavora da solo, segno di scarsissimo tempo/competenze per gestire una presenza online nonostante una domanda fortissima — gap reputazione/visibilita' molto netto. Jacqueline Parrucchieri (Vicenza) e' simile ma con meno recensioni (80 contro quasi 350). Pattern notato: oggi un secondo candidato ('Parrucchiera Giorgia' via Quasimodo) e' stato scartato dall'Analista perche' la ragione sociale trovata su registro imprese non era abbinabile con certezza alla scheda Treatwell (indirizzo dietro paywall) — conferma che l'incrocio con un registro imprese senza indirizzo pubblico va trattato con grande cautela, scartando nel dubbio. Suggerimento pratico: ENTRAMBI i lead di oggi sono casi limite a zero contatti digitali (nessun telefono/email/social/PEC, solo scheda Treatwell): vanno trattati esclusivamente con una visita diretta in salone (non un messaggio scritto), idealmente raggruppando le due visite nella stessa zona di Vicenza centro nello stesso giro. Nessun lead di oggi ha confidence sotto 'alto', ma per entrambi manca qualsiasi contatto telefonico: utile, una volta sul posto, raccogliere subito un numero per poter fissare un secondo passaggio se il primo non basta.",
-    "leadIds": [
-      "jacqueline-parrucchieri-vicenza",
-      "hair-studio-maurizio-vicenza"
-    ]
-  },
-  {
     "date": "2026-10-13",
     "summary": "Giornata con un giro di sostituzione: lo Scout ha proposto inizialmente 3 agriturismi/bar di Santorso, ma 2 (Agriturismo Cabrele e Agriturismo \"Da Mea\") sono stati scartati dal Direttore PRIMA ancora dell'Analista, perché la lavagna storica documentava già questi due domini (agriturismocabrele.it, agriturismodamea.it) come siti propri esistenti, verificati il 09/10 — il controllo DNS odierno aveva dato un falso negativo, probabile instabilità DNS nel sandbox. Il terzo candidato (Caffè Diesis, Santorso) è stato confermato e, con i 2 sostituti trovati dallo Scout, si arriva a 3 lead validi oggi: Caffè Diesis, Pizzeria Diana (Carrè) e Osteria Moderna (Santorso). Il più promettente è probabilmente Pizzeria Diana: è l'unico caso di zero contatti digitali totali ma con altissimo volume di recensioni, quindi il gap reputazione/invisibilità è il più netto — richiede però una visita diretta senza preavviso, più impegnativa. Caffè Diesis e Osteria Moderna sono invece raggiungibili con una telefonata (hanno solo il telefono fisso come contatto), più comode da tentare per prime. Pattern notato: il controllo DNS può dare falsi negativi anche su domini già verificati in passato (vedi Agriturismo Cabrele/Da Mea) — la memoria storica della squadra ha priorità sul dato tecnico del giorno in caso di conflitto, lezione da aggiungere alle regole apprese. Nessun lead di oggi ha confidence sotto 'alto', ma tutti e tre vanno trattati con la cautela delle recensioni non del tutto concordanti tra fonti (specialmente Pizzeria Diana, dove Cylex e RestaurantGuru divergono molto sul voto medio): evitare di citare un numero preciso col cliente.",
     "leadIds": [
@@ -589,6 +581,17 @@
       "bar-pesa-thiene",
       "panificio-broccardo-santorso",
       "confine-cafe-thiene"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "summary": "Lead di oggi: 5/5. Il più promettente sembra Pizza Delizia (Lugo di Vicenza): recensioni eccellenti e genuinamente indipendenti su 4 fonti diverse (5/5 TripAdvisor, 4,6/150 RestaurantGuru, 4,5/101 Google, 4,8/44 Facebook), e la revisione ha anche chiarito un vecchio dubbio della lavagna del 21/11 confermando che il suo numero di telefono è distinto da quello di Pizzeria All'Angelo, un'altra attività della stessa città. Pattern del giorno: Carrè, Chiuppano, Calvene e Fara Vicentino sono risultati completamente saturi sia per parrucchieri/estetica sia per ristorazione (0 candidati validi su 4 tentati in entrambi i settori), il primo caso di doppio azzeramento sullo stesso gruppo di comuni: servito un secondo giro di Scout su altri comuni/settori per raggiungere i 5. Confermata ancora la regola della WebSearch \"extended\" sul dominio esatto: ha scoperto 3 siti reali con DNS negativo (Pizzeria Al Piazzo Zugliano, Pizzeria Da Denis Sarcedo, Alla Cartiera Lugo di Vicenza). Nessun lead di oggi ha confidence \"basso\" (tutti \"alto\"). Suggerimento pratico: su Carrè/Chiuppano/Calvene/Fara Vicentino, nei prossimi giorni concentrarsi solo su botteghe/bar (non ancora provati insieme in questi 4 comuni) invece di parrucchieri/estetica/ristorazione, già esauriti due volte; resta inoltre verificata una riserva \"alto\" non usata oggi (Bar Centrale \"Da Vasco\", Zugliano) per i prossimi giorni.",
+    "leadIds": [
+      "caffe-centrale-breganze",
+      "langolo-di-santina-marano-vicentino",
+      "mini-maxi-villaverla",
+      "pizza-delizia-lugo-di-vicenza",
+      "i-milan-parrucchieri-marano-vicentino"
     ]
   }
 ]
