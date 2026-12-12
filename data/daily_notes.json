@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-13",
-    "summary": "Giornata con un giro di sostituzione: lo Scout ha proposto inizialmente 3 agriturismi/bar di Santorso, ma 2 (Agriturismo Cabrele e Agriturismo \"Da Mea\") sono stati scartati dal Direttore PRIMA ancora dell'Analista, perché la lavagna storica documentava già questi due domini (agriturismocabrele.it, agriturismodamea.it) come siti propri esistenti, verificati il 09/10 — il controllo DNS odierno aveva dato un falso negativo, probabile instabilità DNS nel sandbox. Il terzo candidato (Caffè Diesis, Santorso) è stato confermato e, con i 2 sostituti trovati dallo Scout, si arriva a 3 lead validi oggi: Caffè Diesis, Pizzeria Diana (Carrè) e Osteria Moderna (Santorso). Il più promettente è probabilmente Pizzeria Diana: è l'unico caso di zero contatti digitali totali ma con altissimo volume di recensioni, quindi il gap reputazione/invisibilità è il più netto — richiede però una visita diretta senza preavviso, più impegnativa. Caffè Diesis e Osteria Moderna sono invece raggiungibili con una telefonata (hanno solo il telefono fisso come contatto), più comode da tentare per prime. Pattern notato: il controllo DNS può dare falsi negativi anche su domini già verificati in passato (vedi Agriturismo Cabrele/Da Mea) — la memoria storica della squadra ha priorità sul dato tecnico del giorno in caso di conflitto, lezione da aggiungere alle regole apprese. Nessun lead di oggi ha confidence sotto 'alto', ma tutti e tre vanno trattati con la cautela delle recensioni non del tutto concordanti tra fonti (specialmente Pizzeria Diana, dove Cylex e RestaurantGuru divergono molto sul voto medio): evitare di citare un numero preciso col cliente.",
-    "leadIds": [
-      "caffe-diesis-santorso",
-      "pizzeria-diana-carre",
-      "osteria-moderna-santorso"
-    ]
-  },
-  {
     "date": "2026-10-14",
     "summary": "Giornata con un solo lead trovato dopo una ricerca ampia su Marano Vicentino, Chiuppano, Malo e Vicenza città concentrata su botteghe di vicinato e centri estetici/nail (settori poco battuti negli ultimi giorni): La Fabrique, pasticceria artigianale di Marano Vicentino specializzata in torte nuziali su misura (20-100€), con buona reputazione su aggregatore ma zero presenza online propria confermata da controllo DNS e doppia revisione. È il lead più promettente di oggi, e anche l'unico: numerosi altri candidati (centri estetici su Fresha senza recensioni a Malo, una scheda Cylex ferma al 2019 a Vicenza, una pizzeria a Chiuppano con recensioni discordanti/miste, una gastronomia con fonti incoerenti) sono stati scartati per mancanza di prove solide di reputazione o di verificabilità. Caso particolare da segnalare: a differenza della maggior parte dei lead recenti, l'unico contatto disponibile per La Fabrique è un singolo numero di telefono (verosimilmente un cellulare, prefisso 351) trovato su un'unica fonte non confermata indipendentemente — non è confidence \"basso\" (il controllo incrociato dell'Analista non ha trovato nulla di contrario), ma Federico dovrebbe verificare con discrezione di aver chiamato il numero giusto prima di iniziare il discorso commerciale. Pattern confermato ancora oggi: nei comuni piccoli (Chiuppano, Marano Vicentino) la ricerca web fatica a restituire nomi commerciali esatti e recensioni primarie, producendo soprattutto schede di aggregatori generici (Cylex, Fresha, Tuttocittà) che vanno scartate nel dubbio. Il dato storico resta 0 risposte positive su 19 lead valutati finora: suggerisco di continuare a privilegiare la qualità (come oggi, 1 solo lead ma verificato a fondo) piuttosto che forzare il numero a 3.",
     "leadIds": [
@@ -592,6 +583,17 @@
       "mini-maxi-villaverla",
       "pizza-delizia-lugo-di-vicenza",
       "i-milan-parrucchieri-marano-vicentino"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "summary": "Lead di oggi: 5/5. Il più promettente è la Gelateria Gran Finale (Schio, frazione Giavenale): quasi 157.000 follower Instagram e un rating 4,8/5 su centinaia di voti RestaurantGuru per un gelato 100% senza glutine, un seguito social enorme per un'attività di paese e nessun sito proprio. Pattern notato oggi: a Sarcedo sono stati riproposti due candidati (Dal Pes e Pizzeria Da Denis) già scoperti con sito esistente (dalpes.it, pizzeriadadenis.com) in giornate precedenti — il controllo incrociato con la lavagna storica fatto dall'Analista li ha intercettati correttamente, confermando quanto sia importante questo passaggio anche quando i nuovi Scout non hanno visibilità su tutto lo storico. Confermata ancora la regola sul rating RestaurantGuru duplicato da Google: ha fatto scartare di nuovo 'Il Fornaio di Marco e Cristina' (Chiuppano), già bocciato per lo stesso motivo il 01/12. Suggerimento pratico: la tecnica di partire con WebSearch generica allowed_domains=facebook.com/instagram.com per \"<settore> <comune>\" (invece che da un nome già noto) si è confermata molto produttiva nei paesi piccoli, specialmente per parrucchieri/estetica dove le recensioni testuali sono rare ma l'engagement social è un buon indicatore. Nessun lead di oggi ha confidence \"basso\" (tutti \"alto\"); restano due riserve verificate ma non usate per prudenza: Gelateria \"Il Gelato\" (Carrè, manca indirizzo/telefono) e Il Viticcio Osteria & Bar (Sarcedo, un rating RestaurantGuru alternativo mostra 2,2/5 su 181 voti in contrasto col 100% su 13 recensioni riportato inizialmente — da verificare con più attenzione se riproposto).",
+    "leadIds": [
+      "faraday-bar-fara-vicentino",
+      "la-cicara-schio",
+      "for-you-hair-style-piovene-rocchette",
+      "gelateria-gran-finale-schio",
+      "il-fornaio-dal-1937-fara-vicentino"
     ]
   }
 ]
