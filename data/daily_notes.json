@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-10-16",
-    "summary": "Oggi puntato su parrucchieri/barbieri e botteghe a Schio, Malo, Piovene Rocchette, Vicenza, Zanè (poco battuti nei giorni scorsi, concentrati su ristorazione a Thiene/Valdagno/Carre/Santorso). Trovati 2 lead validi, entrambi \"a contatto difficile\": New Age (parrucchiere, Zane), con pagina Facebook attiva come unico canale, e Art Cut Salon (barberia/parrucchieria, Vicenza), con zero contatti digitali di qualsiasi tipo (solo Treatwell), gestito con due script per visita diretta. Art Cut Salon sembra il piu promettente per volume di recensioni e specialita distintiva (ondulazioni + barberia uomo), ma richiede una visita fisica senza preavviso quindi piu dispendiosa; New Age e piu facilmente contattabile avendo una pagina Facebook reale da messaggiare. Pattern confermato: nel settore parrucchieri/estetica la reputazione forte spesso non si accompagna a presenza digitale (passaparola locale), a differenza della ristorazione dove i siti amatoriali sono piu frequenti. Nessun lead con confidence \"basso\" oggi: entrambi alto, nessuna verifica manuale aggiuntiva necessaria oltre al protocollo standard. Dal feedback storico (19 lead valutati: 9 scartati, 7 inviati, 3 risposto_no, 0 interessati), suggerisco di confrontare nei prossimi feedback se la visita diretta senza preavviso (Art Cut Salon) converte meglio del messaggio scritto su Facebook (New Age). Scartati durante la ricerca di oggi (Scout + controllo incrociato): Salone Antonella, Salone Roberta, Cocis Studio, Salone Mirca (Schio, solo directory senza recensioni/social); SM Parrucchieri, People Parrucchieri, Il Bello delle Donne, Elia e Marina Parrucchieri, Intuizioni (fonte solo Matrimonio.com, sedi ambigue); Piccole Canaglie Toelettatura (Schio, nessuna recensione indipendente); Istituto Velka (Vicenza, solo 2 recensioni); Girondi Expert (Malo, probabile rivenditore di marchio); Da Enzo, Nuova Immagine, Giuli Pet Toelettatura, Estetic Evolution/Nutriestetica Evolution, Irina Patic Beauty Salon (comune/identita non disambiguabile); varie fiorerie/panetterie/gastronomie/boutique a Schio, Malo, Piovene Rocchette, Zane (nessun nome commerciale verificabile con recensioni/social proprie). Nessuna sostituzione necessaria: entrambi i candidati proposti dallo Scout sono stati confermati OK dall'Analista al primo giro.",
-    "leadIds": [
-      "new-age-parrucchieri-zane",
-      "art-cut-salon-vicenza"
-    ]
-  },
-  {
     "date": "2026-10-17",
     "summary": "Giornata senza nuovi lead: due giri completi di ricerca (Scout) hanno esaminato 20 candidati in totale senza trovarne nessuno con confidenza \"alto\". Primo giro su centri estetici/nail a Valdagno, Carre, Thiene (poi pizzerie/bar come ripiego): tutti scartati per fonti insufficienti (solo directory/aggregatori, 0 recensioni, o campione troppo piccolo su Treatwell). Secondo giro su parrucchieri/barbieri (mai esplorati prima in questi comuni) a Thiene, Carre, Chiuppano, Malo, Schio, poi bar/gelaterie: stesso esito, con un pattern sistemico confermato su scala ampia (lezione gia nota del 16/10, ora rafforzata): anche locali con centinaia o migliaia di voti su aggregatori (Sluurpy, RestaurantGuru, matrimonio.com) spesso non hanno nessuna pagina Facebook/Instagram rintracciabile via WebSearch in questo comuni periferici, e l'operatore \"site:facebook.com\" non funziona in questo ambiente di ricerca — la regola corretta resta scartare per dubbio piuttosto che accettare sulla sola base del volume aggregatore. Nessun lead oggi ha quindi confidenza \"basso\" da segnalare, semplicemente non ce ne sono: meglio zero lead che lead sbagliati, come da priorita dell'utente. Suggerimento pratico per i prossimi giorni: provare Vicenza citta (dove l'indicizzazione social si e dimostrata molto migliore nei giorni scorsi) o query mirate per indirizzo/via quando il nome esatto dell'attivita non emerge dalle directory dei piccoli comuni.",
     "leadIds": []
@@ -600,6 +592,17 @@
       "pizzeria-bar-venezia-thiene",
       "la-foietin-schio",
       "al-duomo-osteria-malo"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "summary": "Lead di oggi: 5/5. Il più promettente sembra Il Viticcio Osteria & Bar (Sarcedo): rating alti e coerenti su 4 fonti indipendenti (Google 4,3/5 su 152 recensioni, TripAdvisor 4,6/5, Cylex 4,05/5 su 502 voti, Facebook 100% su 13), un'offerta su più fasce orarie (colazione, pranzo, aperitivo, cena su prenotazione, asporto) e un vecchio dubbio di giorni fa su un rating RestaurantGuru discordante finalmente risolto come artefatto dell'aggregatore. Pattern confermato da data/feedback.json: su 29 lead inviati finora 'ha già un sito' resta il motivo di scarto più frequente (8+ casi su 26 scarti totali) e 0 risposte positive — il rigore sui controlli resta la priorità assoluta, non la quantità. Oggi per la prima volta è stato trovato un lead valido a Carrè nel settore botteghe (Zironda \"Dal Baffo\", alimentari), dopo mesi in cui quel comune risultava quasi cieco su parrucchieri e ristorazione: suggerisco di continuare a esplorare botteghe di nicchia nei comuni piccoli e periferici, dove la saturazione di siti esistenti è minore che nella ristorazione classica. Nessun lead di oggi ha confidence diversa da 'alto', ma segnalo che Zironda \"Dal Baffo\" (Carrè) va verificato telefonicamente o di persona PRIMA di qualunque contatto commerciale: il fondatore storico è deceduto alcuni anni fa e, pur con prove solide di continuità familiare da due articoli di cronaca indipendenti, non è stata trovata una conferma diretta che il negozio sia regolarmente aperto oggi.",
+    "leadIds": [
+      "il-forno-suman-zane",
+      "il-viticcio-osteria-bar-sarcedo",
+      "agriturismo-cera-una-volta-lugo-di-vicenza",
+      "medoro-cani-e-gatti-thiene",
+      "dal-baffo-zironda-carre"
     ]
   }
 ]
