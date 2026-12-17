@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-10-18",
-    "summary": "Tra i due lead di oggi, La Villa Ristorante (Piovene Rocchette) appare il piu promettente: 570 recensioni a 4.8/5 su tre fonti indipendenti concordanti indicano una clientela molto ampia e fedele che un sito vetrina potrebbe convertire subito in prenotazioni dirette, mentre Civico 5 (Marano Vicentino) ha un pubblico piu di nicchia (celiaci/intolleranti) ma estremamente fedele e un angle narrativo fortissimo (forno dedicato gluten-free). Pattern confermato oggi: nei comuni di Malo/Marano Vicentino/Piovene Rocchette/Zane molti ristoranti con tanti voti su RestaurantGuru risultano privi di FB/IG rintracciabile via WebSearch, ma incrociare con un secondo aggregatore indipendente (Glutoapp/Wanderlog/Matrimonio.com) che concorda su nome/indirizzo ha permesso di promuovere entrambi i candidati da dubbio ad alto invece di scartarli subito. Suggerimento pratico: entrambi i lead di oggi sono a zero contatti digitali/telefonici, quindi vanno accorpati nel prossimo giro di visite fisiche insieme ai lead analoghi gia in lista (Ma.Gio, Hair Studio, Art Cut Salon, Cuore, Fariza) per ottimizzare gli spostamenti in zona. Nessun lead con confidence basso oggi, quindi nessuna verifica aggiuntiva richiesta prima del contatto. Dato il tasso di risposta finora osservato nel registro feedback (7 inviati, 3 risposto_no, 0 risposto_si su 19 valutati all'8/10), conviene continuare a privilegiare la qualita della selezione rispetto al numero di lead.",
-    "leadIds": [
-      "civico-5-bruschetteria-marano-vicentino",
-      "la-villa-ristorante-piovene-rocchette"
-    ]
-  },
-  {
     "date": "2026-10-19",
     "summary": "Oggi nessun lead valido: lo Scout ha esplorato Chiuppano, Carrè e Santorso per parrucchieri/barbieri/centri estetici senza riuscire a identificare nemmeno un nome di attività specifico (WebSearch in questo ambiente non indicizza questi settori in questi tre piccoli comuni, restituendo solo indirizzi anonimi da Cylex senza ragione sociale), e ha poi esaminato 7 candidati a Thiene nel settore botteghe di vicinato (pasticcerie, gastronomie), scartandoli tutti per fonti insufficienti (solo aggregatori senza pagina social propria o recensioni sostanziali verificabili, o un'email su dominio proprio trattata come indizio di sito già esistente). Nessun candidato è arrivato alla fase di revisione dell'Analista, quindi oggi non ci sono lead con confidence 'basso' da segnalare: la soglia 'alto' richiesta non è mai stata raggiunta, in linea con la priorità di qualità sulla quantità. Pattern notato: a differenza della ristorazione/bar, dove negli ultimi giorni il WebSearch ha funzionato bene anche in questi stessi comuni (Pizzeria Diana a Carrè, Caffè Diesis e Osteria Moderna a Santorso), i settori parrucchieri/estetica/barbieri sembrano sistematicamente meno indicizzati nei comuni più piccoli, mentre a Vicenza città lo stesso settore ha prodotto ottimi risultati nei giorni scorsi (Hair Studio, Jacqueline, Art Cut Salon) grazie a Treatwell. Suggerimento pratico: nei prossimi giri evitare di forzare parrucchieri/estetica nei comuni piccoli già rivelatisi poveri di fonti (Chiuppano, Carrè, Santorso), preferendo lì ristorazione/bar/botteghe già dimostrati più produttivi, e riservare parrucchieri/estetica a Vicenza città o a comuni medi non ancora esauriti (es. Malo, Schio) dove Treatwell può emergere come fonte diretta.",
     "leadIds": []
@@ -609,6 +601,17 @@
       "bar-alla-corte-zane",
       "namaste-centro-estetico-piovene-rocchette",
       "fashion-studio-hair-design-piovene-rocchette"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "summary": "Lead di oggi: 5/5. Il più promettente sembra Hops 'N Rocks (Sarcedo): combina un buon seguito social (quasi 700 \"mi piace\"), musica dal vivo con artisti locali e una possibile selezione tra i migliori locali vicentini 2025, un profilo raro e distintivo per un bar di paese. Pattern notato oggi: il gruppo di Scout assegnato a Chiuppano/Carrè/Zanè/Calvene sulle botteghe di vicinato è tornato con zero candidati validi nonostante una ricerca attiva, segno che quei comuni più vicini sono ormai saturi anche su questi settori, mentre le ricerche generiche per settore+comune (non da nomi già noti) nei comuni assegnati agli altri due Scout hanno prodotto 6 candidati su 6 superati in revisione. Due lead (Pizzeria da Moreno e The Beauty Room) hanno materiale online molto scarno (nessuna recensione testuale, pochi dati): i messaggi restano onesti e non inventano dettagli, ma vanno trattati con più cautela nel primo contatto. Suggerimento pratico: continuare a privilegiare le ricerche generiche per settore+comune nei comuni più periferici, specialmente nei settori botteghe ormai saturi vicino a Chiuppano. Nessun lead di oggi ha confidence diversa da \"alto\". Riserva verificata non usata oggi: Avant Garde Parrucchieri di Zolin Alessia (Breganze) — presenza social modesta (155 \"mi piace\"), zero recensioni reperite, ma identità e assenza di sito confermate indipendentemente: disponibile per un giorno futuro.",
+    "leadIds": [
+      "ristorante-al-bosco-thiene",
+      "pizzeria-da-moreno-marano-vicentino",
+      "pizzeria-bruschetteria-opera-santorso",
+      "the-beauty-room-estetica-breganze",
+      "hops-n-rocks-sarcedo"
     ]
   }
 ]
