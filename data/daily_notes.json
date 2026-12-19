@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-10-20",
-    "summary": "Giornata con 2 lead validi, entrambi pizzerie trovate a Zanè e Schio dopo aver evitato i comuni già battuti ieri (Chiuppano/Carrè/Santorso/Thiene). Pizzeria Addis Abeba (Zanè, ottima reputazione storica su 4 aggregatori indipendenti, ma zero contatti digitali/telefonici: solo visita di persona) e Pizzeria Trinità (Schio, ottima pizza da asporto su 2-3 aggregatori concordanti, unico contatto un telefono fisso spesso occupato nelle ore di punta: script telefonico per fissare l'incontro). Nessun candidato bocciato dal controllo incrociato dell'Analista oggi; diversi candidati scartati già dallo Scout per segnali di sito esistente (bottone \"Sito Web\" su italia.it/besttime.app) o fonti insufficienti.",
-    "leadIds": [
-      "pizzeria-trinita-schio",
-      "pizzeria-addis-abeba-zane"
-    ]
-  },
-  {
     "date": "2026-10-21",
     "summary": "Giornata a rotazione su Thiene/Carre/Chiuppano/Santorso, settori bar/pasticcerie/gelaterie/botteghe/parrucchieri-estetica come priorita. Carre, Chiuppano e Santorso sono rimasti pressoche privi di candidati verificabili (WebSearch non indicizza bene questi comuni piccoli per questi settori). 1 lead valido: Bar Buzzolan (Thiene), bar storico con bancone rinnovato, molto frequentato dai giovani, confermato da TRE aggregatori indipendenti (Sluurpy, piatti.menu, RestaurantGuru) con dettagli qualitativi divergenti tra loro (prova di reale indipendenza, non mirror). Caso 'zero contatti digitali': nessun telefono/email/social/PEC trovato, quindi contatto possibile solo con visita di persona diretta (due script predisposti, titolare e dipendente-tramite). Nota di attenzione: questo stesso locale era stato scartato il 17/10 per fonte singola; oggi la soglia e' stata superata con margine grazie a un terzo aggregatore.",
     "leadIds": [
@@ -618,6 +610,17 @@
       "macelleria-timonchio-santorso",
       "thiene-fiorita-thiene",
       "estetica-la-dea-villaverla"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "summary": "Lead di oggi: 5/5. Il più promettente sembra Salone Daniela (Santorso, parrucchiere): impresa attiva con 3 dipendenti dichiarati (dato camerale 2025), identità confermata su più fonti indipendenti nonostante un profilo online scarno. Pattern della giornata: la zona più vicina (Chiuppano/Carrè/Zanè/Calvene) si è confermata molto saturata sul primo giro (solo 1 candidato su 4 superava i controlli, con 3 siti reali scoperti solo via WebSearch extended dopo DNS falso negativo: MiaPizza Chiuppano, Bronxe Grill e Pensieri Golosi Zanè), mentre il secondo giro su Zugliano/Fara V. per parrucchieri/estetica ha reso meglio (2 lead buoni). Il Direttore ha scartato preventivamente 3 candidati già noti alla lavagna storica (Colorarmony Marano V. e Estetica Velvet Marano V. per precedenti scarti, Panificio Trentin Cogollo per promettenza insufficiente già verificata il 06/12) e altri 3 nel secondo giro (Per Lui e Lei Sarcedo: sito perluieleisarcedo.it; Gli Amici di Paco Breganze: precedente storico ripetuto; Rosticceria Flavia Breganze: sito rosticceriaflavia.com), evitando revisioni Analista inutili. Due lead extra verificati 'alto' (Centro Estetico Life Villaverla, Pimpa's Place Calvene) restano riserve non usate per eccesso rispetto al tetto di 5. Nessun lead con confidence 'basso': tutti e 5 sono ad alta confidenza, ma 3 di essi (Namastè Beauty e Relax, Salone Daniela, Dolce Forno) hanno profili dati molto poveri (niente recensioni testuali o orari): consigliato a Federico di confermare telefonicamente orari e dettagli al primo contatto.",
+    "leadIds": [
+      "salone-marangoni-zugliano",
+      "namaste-beauty-relax-zugliano",
+      "dolce-forno-marano-vicentino",
+      "salone-daniela-santorso",
+      "caffe-vecchio-veneto-thiene"
     ]
   }
 ]
